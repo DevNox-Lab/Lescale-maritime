@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #f0f3f8;
+  --color-navy-100: #d9e0ed;
+  --color-navy-200: #b3c1db;
+  --color-navy-300: #8da2c9;
+  --color-navy-400: #6783b7;
+  --color-navy-500: #4164a5;
+  --color-navy-600: #344f84;
+  --color-navy-700: #273b63;
+  --color-navy-800: #1a2842;
+  --color-navy-900: #0d1421;
+  --color-navy-950: #070a11;
+
+  --color-ocean-50: #eef6fb;
+  --color-ocean-100: #d5eaf6;
+  --color-ocean-200: #abd5ed;
+  --color-ocean-300: #81c0e4;
+  --color-ocean-400: #57abdb;
+  --color-ocean-500: #2d96d2;
+  --color-ocean-600: #2478a8;
+  --color-ocean-700: #1b5a7e;
+  --color-ocean-800: #123c54;
+  --color-ocean-900: #091e2a;
+
+  --color-gold-50: #fdf8ef;
+  --color-gold-100: #faedcf;
+  --color-gold-200: #f5db9f;
+  --color-gold-300: #f0c96f;
+  --color-gold-400: #ebb73f;
+  --color-gold-500: #d4a438;
+  --color-gold-600: #a8832d;
+  --color-gold-700: #7c6222;
+  --color-gold-800: #504016;
+  --color-gold-900: #28200b;
+
+  --color-cream-50: #fefcf8;
+  --color-cream-100: #fdf9f0;
+  --color-cream-200: #faf3e1;
+  --color-cream-300: #f5e8c8;
+  --color-cream-400: #eddcaf;
+
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
